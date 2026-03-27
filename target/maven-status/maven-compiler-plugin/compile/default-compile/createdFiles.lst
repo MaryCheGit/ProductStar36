@@ -1,0 +1,5 @@
+com\example\ProductStar36\App.class
+com\example\ProductStar36\exception\ExamProcessingException.class
+com\example\ProductStar36\service\ResultsProcessor.class
+com\example\ProductStar36\config\AppConfig.class
+com\example\ProductStar36\model\ExamResult.class
